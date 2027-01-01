@@ -8,7 +8,7 @@ export default defineConfig({
         Head: './components/Head.astro',
         Footer: './components/Footer.astro',
       },
-      customCss: ['./styles/used.css'],
+      customCss: ['./styles/used.css', '@fontsource/roboto'],
       routeMiddleware: './src/routeData.ts',
     }),
   ],

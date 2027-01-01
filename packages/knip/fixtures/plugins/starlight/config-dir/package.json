@@ -1,0 +1,12 @@
+{
+  "name": "@plugins/starlight-config-dir",
+  "dependencies": {
+    "@astrojs/starlight": "*",
+    "astro": "*"
+  },
+  "knip": {
+    "starlight": {
+      "config": ["config/astro.config.mjs"]
+    }
+  }
+}
